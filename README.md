@@ -43,7 +43,7 @@ El dashboard se lee como una historia en **cuatro actos**: cada uno responde una
 
 ### 1 · Resumen ejecutivo global
 
-![Resumen ejecutivo](1 .png)
+![Resumen ejecutivo](1.png)
 
 **Qué muestra:** ingresos trimestrales de ~US$3 mil M (2011) a ~US$9,4 mil M (2024); la caída de 2020 se recuperó en un año y la red de tiendas crece año a año.
 
